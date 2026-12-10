@@ -1,9 +1,9 @@
 [awesome-link]:  https://github.com/sindresorhus/awesome
-[awesome-badge]: https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
-[travis-link]:   https://travis-ci.org/awesome-css-group/awesome-css
-[travis-badge]:  https://travis-ci.org/awesome-css-group/awesome-css.svg?branch=master
+[awesome-badge]: https://awesome.re/badge.svg
+[build-link]:    https://github.com/awesome-css-group/awesome-css/actions/workflows/links.yml
+[build-badge]:   https://github.com/awesome-css-group/awesome-css/actions/workflows/links.yml/badge.svg
 
-# Awesome CSS [![Awesome][awesome-badge]][awesome-link] [![Travis Build Status][travis-badge]][travis-link] 
+# Awesome CSS [![Awesome][awesome-badge]][awesome-link] [![Link Check][build-badge]][build-link] 
 
 > /* A curated list of awesome frameworks, style guides, and other cool nuggets for writing amazing CSS. */
 

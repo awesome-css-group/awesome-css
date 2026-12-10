@@ -2,7 +2,7 @@
   "private": true,
   "name": "awesome-css",
   "version": "1.0.0",
-  "descritpion": "A curated list of awesome frameworks, style guide and other cool nuggets for the amazing CSS.",
+  "description": "A curated list of awesome frameworks, style guide and other cool nuggets for the amazing CSS.",
   "scripts": {
     "test": "doctoc README.md --github"
   },
