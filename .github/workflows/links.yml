@@ -1,0 +1,29 @@
+name: Link Check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    # Weekly, to catch links that rot over time.
+    - cron: '0 6 * * 1'
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links in README
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # 403/406/429/503 are returned by bot-protection (Cloudflare, etc.)
+          # for pages that are perfectly alive in a browser, so accept them
+          # rather than failing the build on false positives.
+          args: >-
+            --no-progress
+            --accept '100..=103,200..=299,403,406,429,503'
+            README.md
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,28 @@
+name: Suggestion
+description: Request new content, suggest a modification, or start a discussion.
+title: "[Suggestion]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to contribute to Awesome CSS!
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this issue about?
+      options:
+        - Request to add new feature/content
+        - Suggest modifications to existing content
+        - Discuss a feature/content
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Give a brief description for your selection above.
+      placeholder: Tell us more...
+    validations:
+      required: true
