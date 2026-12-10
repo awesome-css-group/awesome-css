@@ -370,12 +370,13 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 
 ## Books :books:
 
+* [Acing the Frontend Interview](https://www.manning.com/books/acing-the-frontend-interview) – Stand out from the crowd in frontend interviews.
 * [CSS: The Definitive Guide, 4th Edition](http://shop.oreilly.com/product/0636920012726.do)  - Visual Presentation for the Web
 * [CSS: The Missing Manual](http://shop.oreilly.com/product/0636920036357.do) – Really Helpful in Advancing your Design Skills to a whole new Level
 * [CSS Secrets](http://shop.oreilly.com/product/0636920031123.do) – Better Solutions to Everyday Web Design Problems
 * [Every Layout: Relearn CSS Layout](https://every-layout.dev/) – Solving responsive layout problems using algorithmic design.
 * [Tiny CSS Projects](https://www.manning.com/books/tiny-css-projects) – Improve the way you write CSS as you build 12 tiny projects.
-* [Acing the Frontend Interview](https://www.manning.com/books/acing-the-frontend-interview) – Stand out from the crowd in frontend interviews.
+* [Vanilla Web](https://www.manning.com/books/vanilla-web) – A guide to building serious web applications using the tools built right into the browser.
 
 <sub>[⇧ back to top](#contents)</sub>
 
