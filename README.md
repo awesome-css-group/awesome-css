@@ -3,7 +3,7 @@
 [build-link]:    https://github.com/awesome-css-group/awesome-css/actions/workflows/links.yml
 [build-badge]:   https://github.com/awesome-css-group/awesome-css/actions/workflows/links.yml/badge.svg
 
-# Awesome CSS [![Awesome][awesome-badge]][awesome-link] [![Link Check][build-badge]][build-link] 
+# Awesome CSS [![Awesome][awesome-badge]][awesome-link] [![Link Check][build-badge]][build-link]
 
 > /* A curated list of awesome frameworks, style guides, and other cool nuggets for writing amazing CSS. */
 
@@ -17,7 +17,7 @@ This document is a curated list of frameworks, style guides, and cool nuggets of
 
 If you're struggling with something CSS-related, look for answers within the following resources:
 
-- [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
+- [CSS @ dxsrc](https://dxsrc.org/topics/css/) - CSS news and news archive.
 - [CSS - MDN - Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Reddit (CSS)](https://www.reddit.com/r/css/)
 - [StackOverflow (CSS)](https://stackoverflow.com/questions/tagged/css)
