@@ -17,6 +17,7 @@ This document is a curated list of frameworks, style guides, and cool nuggets of
 
 If you're struggling with something CSS-related, look for answers within the following resources:
 
+- [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
 - [CSS - MDN - Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Reddit (CSS)](https://www.reddit.com/r/css/)
 - [StackOverflow (CSS)](https://stackoverflow.com/questions/tagged/css)
@@ -74,6 +75,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [CSSOM](https://github.com/NV/CSSOM) - CSS Object Model implemented in pure JavaScript.
 * [CSSTree](https://github.com/csstree/csstree) - Detailed CSS parser with syntax validator.
 * [Gonzales PE](https://github.com/tonyganch/gonzales-pe) - CSS parser with support for preprocessors.
+* [Lightning CSS](https://lightningcss.dev) - CSS parser, transformer, bundler, and minifier.
 * [Mensch](https://github.com/brettstimmerman/mensch) - A decent CSS parser.
 * [ParserLib](https://github.com/CSSLint/parser-lib) - CSSLint/parser-lib.
 * [PostCSS](https://github.com/postcss/postcss) - Transforming styles with JS plugins.
@@ -251,6 +253,8 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 
 * [Beautiful CSS box-shadow examples](https://getcssscan.com/css-box-shadow-examples) - Curated collection of 93 beautiful CSS box-shadow. Click to copy.
 * [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
+* [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
+* [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
 - [CSS Checker](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
 * [Css-loader](https://github.com/webpack/css-loader)
 * [CSSnippets](https://cssnippets.shefali.dev/) - A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
@@ -373,6 +377,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [CSS Grids videos tutorial](https://cssgrid.io/) - Free video course by Wes Bos to learn CSS Grids.
 * [CSS Hands-on Tutorial](https://labex.io/tutorials/quick-start-with-css-free-tutorials-413795) - Free CSS hands-on tutorial by LabEx.
 * [CSS Math Functions](https://stackdiary.com/css-math-functions/) - Using CSS Math for responsive design.
+* [Deoit](https://deoit.js.org) - Free browser-based code editor with interactive CSS lessons (flexbox, grid, animations, responsive design).
 * [Flexbox video tutorial](https://flexbox.io/) - Free video course by Wes Bos to learn flexbox.
 * [Organize CSS with a Modular Architecture: OOCSS, BEM, SMACSS](https://snipcart.com/blog/organize-css-modular-architecture) - In-depth intro to OOCSS, BEM, SMACSS, with examples.
 * [Work With Animations](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Work_with_animations) - Inspecting animations.
