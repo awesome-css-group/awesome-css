@@ -255,6 +255,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
 * [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
 * [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
+* [CodeShack CSS Clip-Path Generator](https://codeshack.io/css-clip-path-generator/) - Visual clip-path editor for polygon, circle, ellipse, inset, path() and shape() with a live preview.
 - [CSS Checker](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
 * [Css-loader](https://github.com/webpack/css-loader)
 * [CSSnippets](https://cssnippets.shefali.dev/) - A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
