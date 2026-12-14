@@ -257,6 +257,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
 - [CSS Checker](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
 * [Css-loader](https://github.com/webpack/css-loader)
+* [css-typed-vars](https://github.com/StanislavKozachenko/css-typed-vars) - Generates typed TypeScript constants from the CSS custom properties in your stylesheets, so a renamed variable fails at compile time.
 * [CSSnippets](https://cssnippets.shefali.dev/) - A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
 * [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
 * [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
