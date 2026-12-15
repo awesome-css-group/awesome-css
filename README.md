@@ -178,6 +178,7 @@ _[You can find more frameworks at "awesome-css-frameworks"](https://github.com/t
 ## Style Guide
 
 * [AUI](http://docs.atlassian.com/aui/latest/docs) by Atlassian Design
+* [Everyone's Design](https://everyonesdesign.pages.dev/) - Brand style guides with CSS custom properties for 76 brands, covering colors, typography, components and border radii.
 * [Fluent UI](https://github.com/microsoft/fluentui) by Microsoft
 * [GitHub CSS Style Guide](https://primer.github.io/) by Github
 * [Lighting Design System](https://www.lightningdesignsystem.com/) by Salesforce
