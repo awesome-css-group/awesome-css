@@ -251,6 +251,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 
 ## Miscellaneous
 
+* [Awesome UI Interactions](https://shifulegend.github.io/awesome-ui-interactions/) - Copy-paste buttons, menus, sliders, loaders and other small UI interactions in plain HTML, CSS and JavaScript, each with a live demo.
 * [Beautiful CSS box-shadow examples](https://getcssscan.com/css-box-shadow-examples) - Curated collection of 93 beautiful CSS box-shadow. Click to copy.
 * [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
 * [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
