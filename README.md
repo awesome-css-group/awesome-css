@@ -107,6 +107,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [Chota](https://jenil.github.io/chota/) - A responsive, customizable micro-framework (3kb) with helpful utilities and a grid system.
 * [Cirrus](https://spiderpig86.github.io/Cirrus/) - A fully responsive and comprehensive CSS framework with beautiful controls and simplistic structure.
 * [Foundation](http://foundation.zurb.com/) - advanced responsive front-end framework.
+* [Frutiger-aero.css](https://github.com/lightgames-org/frutiger-aero-css) - Glossy Frutiger Aero components for plain HTML: glass panels, windows, buttons and menus in one CSS file.
 * [Halfmoon](https://www.gethalfmoon.com/) - A responsive front-end framework with a built-in dark mode.
 * [Hasser CSS](https://github.com/HeavenMercy/HasserCSS) - A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
 * [Inuit.css](http://inuitcss.com/) - Powerful, scalable, Sass-based, BEM, OOCSS framework.
