@@ -224,6 +224,7 @@ View more style guides at [Website Style Guide Resources](http://styleguides.io/
 * [Classy](https://github.com/inturn/classy)
 * [Csjs](https://github.com/rtsao/csjs)
 * [JSS](https://github.com/cssinjs/jss)
+* [Panda CSS](https://panda-css.com/) - Build-time CSS-in-JS with type-safe styles and design tokens.
 * [React-styled](https://github.com/bloodyowl/react-styled)
 * [React-with-styles](https://github.com/airbnb/react-with-styles)
 * [Styled-components](https://github.com/styled-components/styled-components)
