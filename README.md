@@ -258,6 +258,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 - [CSS Checker](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
 * [Css-loader](https://github.com/webpack/css-loader)
 * [CSSnippets](https://cssnippets.shefali.dev/) - A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
+* [CSS Timeline & Roadmap Generator](https://web-revizor.github.io/css-timeline-generator/) - Generator of responsive timelines and roadmaps with HTML and CSS, React or PHP output.
 * [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
 * [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
 * [Flexbox Patterns](https://flexboxpatterns.com/) by cjcenizal
