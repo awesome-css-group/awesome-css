@@ -259,6 +259,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [Css-loader](https://github.com/webpack/css-loader)
 * [CSSnippets](https://cssnippets.shefali.dev/) - A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
 * [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
+* [DESIGN.md & Tailwind v4 @theme Generator](https://sheydin.com/tools/design-md) - Free client-side WCAG 2.2 AA contrast, non-text border (1.4.11), and dual-surface focus ring (2.4.13) checker with OKLCH lightness-only auto-fix, live Tab-navigable preview, and Tailwind v4 `@theme` / W3C `tokens.json` export.
 * [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
 * [Flexbox Patterns](https://flexboxpatterns.com/) by cjcenizal
 * [GradientArt](https://gra.dient.art/) - An advanced CSS gradient editor with layering, design tools and free cloud storage.
