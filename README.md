@@ -251,6 +251,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 
 ## Miscellaneous
 
+* [AppyGrid Tailwind clamp() Calculator](https://www.appygrid.com/tailwind-clamp-calculator/) - Fluid font sizes and spacing with clamp(), as plain CSS, a CSS variable, a Tailwind class or a Tailwind v4 @theme token, with a warning for size ranges that may hinder 200% zoom.
 * [Beautiful CSS box-shadow examples](https://getcssscan.com/css-box-shadow-examples) - Curated collection of 93 beautiful CSS box-shadow. Click to copy.
 * [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
 * [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
