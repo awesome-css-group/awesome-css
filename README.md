@@ -99,6 +99,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 ## Frameworks :art:
 
 * [AgnosticUI](https://www.agnosticui.com/) - Accessible CSS component primitives that also work with React, Vue 3, Svelte, and Angular.
+* [Alloy CSS](https://alloyhtml.com/) - A CSS kit for HTML rendered on the server, whose menus, dialogs and tabs work with JavaScript turned off.
 * [Bonsai](https://www.bonsaicss.com/) - A complete Utility First CSS Framework for less than 50kb.
 * [Bootstrap](https://getbootstrap.com/) - The most popular HTML, CSS, and JS framework.
 * [Bulma](http://bulma.io/) - A modern CSS framework based on Flexbox. Also has Sass import for modification.
