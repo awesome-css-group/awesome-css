@@ -271,6 +271,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [Norito CSS Tools](https://norito.in/design/) - Free CSS and SVG generators: gradients, box-shadow, border-radius, clamp(), easing curves, filters, tileable patterns, blob shapes, and noise textures. Copy the CSS, nothing uploaded.
 * [OKLCH Studio](https://oklchstudio.pages.dev/) - Pure-math OKLCH 50-950 perceptual color scale generator, 60/30/10 UI pairings, Display-P3 gamut mapping, and WCAG 2.1 + APCA Lc contrast checker.
 * [Pacgie Tools](https://www.pacgie.com) - Collection of free CSS generators.
+* [PT to PX Converter](https://thedevtoolset.com/tools/pt-to-px-converter/) - Converts CSS points and pixels at the exact 4/3 ratio and rewrites every pt or px value in a pasted print stylesheet or HTML email.
 * [RevengeCSS](https://github.com/Heydon/REVENGE.CSS) - A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
 * [Single Div Project](https://github.com/ManrajGrover/SingleDivProject) - One `<div>`. Many possibilities.
 * [SwatchAtlas OKLCH & WCAG Tools](https://swatchatlas.com/oklch-converter/) - W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.
