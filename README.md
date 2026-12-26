@@ -265,6 +265,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
 * [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
 * [Flexbox Patterns](https://flexboxpatterns.com/) by cjcenizal
+* [FoldCheck Foldable CSS SDK](https://foldcheck.com/sdk) - Free W3C Viewport Segments API and Device Posture CSS toolkit (under 6 KB, MIT) with a live hinge-gutter CSS generator and fallbacks for foldable phones.
 * [GradientArt](https://gra.dient.art/) - An advanced CSS gradient editor with layering, design tools and free cloud storage.
 * [Live editor for CSS and LESS](https://github.com/webextensions/live-css-editor) - Magic CSS extension for Chrome, Firefox and Edge.
 * [Loading](https://loading.onemilliontools.com) - Free gallery of loading animations drawn from mathematics, nature, physics and hand-drawn mechanical drawings, with adjustable colours and speed and copyable HTML or React code.
