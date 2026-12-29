@@ -106,6 +106,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [Charts.css](https://chartscss.org/) - CSS data visualization framework.
 * [Chota](https://jenil.github.io/chota/) - A responsive, customizable micro-framework (3kb) with helpful utilities and a grid system.
 * [Cirrus](https://spiderpig86.github.io/Cirrus/) - A fully responsive and comprehensive CSS framework with beautiful controls and simplistic structure.
+* [Cybercore CSS](https://github.com/sebyx07/cybercore-css) - Cyberpunk design framework in one stylesheet, with no JavaScript.
 * [Foundation](http://foundation.zurb.com/) - advanced responsive front-end framework.
 * [Halfmoon](https://www.gethalfmoon.com/) - A responsive front-end framework with a built-in dark mode.
 * [Hasser CSS](https://github.com/HeavenMercy/HasserCSS) - A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
