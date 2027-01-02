@@ -272,6 +272,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [OKLCH Studio](https://oklchstudio.pages.dev/) - Pure-math OKLCH 50-950 perceptual color scale generator, 60/30/10 UI pairings, Display-P3 gamut mapping, and WCAG 2.1 + APCA Lc contrast checker.
 * [Pacgie Tools](https://www.pacgie.com) - Collection of free CSS generators.
 * [RevengeCSS](https://github.com/Heydon/REVENGE.CSS) - A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
+* [Sillage CSS Transitions](https://sillageresearch.com/en/transitions) - 33 interface transitions in plain CSS, one file each, with a live demo, settings and a reduced-motion version.
 * [Single Div Project](https://github.com/ManrajGrover/SingleDivProject) - One `<div>`. Many possibilities.
 * [SwatchAtlas OKLCH & WCAG Tools](https://swatchatlas.com/oklch-converter/) - W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.
 * [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) - Interactive CSS `backdrop-filter` and SVG `feDisplacementMap` liquid glass generator with live refraction controls and copy-paste code.
